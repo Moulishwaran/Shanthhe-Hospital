@@ -1,0 +1,6 @@
+{
+  "name": "Santhe Multi-Speciality Hospital",
+  "description": "Santhe Multi-Speciality Hospital (சந்தே மல்டி-ஸ்பெஷலிட்டி ஹாஸ்பிடல்) in Thanjavur. Trusted medical care, Orthopedics, and multi-specialty services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
